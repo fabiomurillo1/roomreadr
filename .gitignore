@@ -1,0 +1,7 @@
+venv/
+model.pt
+__pycache__/
+*.pyc
+.deepface/
+.cache/
+.idea/
